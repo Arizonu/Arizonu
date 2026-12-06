@@ -5,7 +5,7 @@ Studiuję kognitywistykę w **Polsko-Japońskiej Akademii Technik Komputerowych 
 
 ## 🔭 Wybrane projekty
 
-- **[NeuroLab Pro](https://arizonu.github.io/portfolio/techniczne/neurolab-pro/)**: pracownia neuronauki obliczeniowej w przeglądarce (three.js, modele Hodgkina-Huxleya, sieci neuronowe)
+- **[NeuroLab Pro](https://github.com/Arizonu/neurolab-pro)** ([na żywo](https://arizonu.github.io/neurolab-pro/)): pracownia neuronauki obliczeniowej w przeglądarce (three.js, modele Hodgkina-Huxleya, sieci neuronowe)
 - **[Shannon Buster](https://arizonu.github.io/portfolio/techniczne/shannon-buster/)**: jak przechytrzyć Maszynę Shannona (projekt zespołowy)
 - **[Zdrowa dziesiątka](https://arizonu.github.io/portfolio/techniczne/zdrowa-dziesiatka/)**: teleturniej o zdrowiu dla seniorów
 
